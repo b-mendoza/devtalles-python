@@ -19,7 +19,7 @@ is_active: bool = True
 is_account_verified: bool = False
 is_studying: bool = True
 
-# Lists of elements (list[<primitive-data-type>])
+# list holds an ordered group of values.
 numeric_values: list[int] = [1, 2, 3]
 text_entries: list[str] = ["a", "b", "c"]
 
