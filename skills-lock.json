@@ -109,6 +109,12 @@
       "skillPath": "skills/rewriting-code-strictly/SKILL.md",
       "computedHash": "eb13c689e71fee485ce912eb51f2312a157594cdb2619e5b81b7c8c83780f64d"
     },
+    "spec-driven-development": {
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/spec-driven-development/SKILL.md",
+      "computedHash": "2dee9aa940633b7b5e0f45be34839ab31c0de98d482e16772c5cd350f4b91b4b"
+    },
     "subagent-driven-development": {
       "source": "obra/superpowers",
       "sourceType": "github",
