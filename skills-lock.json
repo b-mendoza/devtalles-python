@@ -61,6 +61,12 @@
       "skillPath": "skills/interview-me/SKILL.md",
       "computedHash": "efded91ac7f7626239b338ce8622afeb557151b86532b632f3c9eb5b2ff9048f"
     },
+    "planning-codebase-restructuring": {
+      "source": "b-mendoza/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/planning-codebase-restructuring/SKILL.md",
+      "computedHash": "569491162043372bc12f0f37a7559a6f1dfa50088c208a877c8881009cf74596"
+    },
     "pr-creator": {
       "source": "b-mendoza/agent-skills",
       "sourceType": "github",
