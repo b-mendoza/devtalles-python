@@ -14,7 +14,7 @@ cat_population: int = 1
 price: float = 20.42
 temperature: float = 27.3
 
-# Booleans (bool) -> true- or false-like values
+# bool holds True or False.
 is_active: bool = True
 is_account_verified: bool = False
 is_studying: bool = True
