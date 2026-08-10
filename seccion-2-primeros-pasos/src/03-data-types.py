@@ -1,7 +1,7 @@
 from typing import Literal
 
 # Examples of data types.
-# Strings (str) -> basically, text
+# str holds text.
 user_name: str = "Bryan"
 greeting: str = "Hello"
 
