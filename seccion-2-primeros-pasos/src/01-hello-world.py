@@ -1,4 +1,5 @@
 def main() -> None:
+    # Explicit type annotation
     name: str = "Bryan"
 
     print(f"Hello, {name}!")
