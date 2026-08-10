@@ -35,7 +35,7 @@
       "source": "b-mendoza/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/diagnosing-root-causes/SKILL.md",
-      "computedHash": "06de33910aa3f3a5ad2b8ff3ba5d33aa183316fb95e25af049c20f393ffa4f44"
+      "computedHash": "9c62253ec7dc3648212bf8551dde73fa5ecd143101b69549ad79fb322930b753"
     },
     "executing-plans": {
       "source": "obra/superpowers",
