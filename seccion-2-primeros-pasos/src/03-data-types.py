@@ -28,7 +28,8 @@ predefined_choices: tuple[
     Literal["day"], Literal["green"], Literal["happy"], Literal[5]
 ] = ("day", "green", "happy", 5)
 
-# sets -> they can hold only unique references of a value, duplicates are excluded/filtered out
+# set holds unique values only.
+# Python does not include duplicate values in a set.
 # unique_integers_collection: set[Literal[1, 2, 3]] = {
 unique_integers_collection: set[int] = {
     1,
