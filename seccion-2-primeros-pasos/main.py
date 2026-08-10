@@ -1,5 +1,5 @@
 def main() -> None:
-    name = "Bryan Mendoza"
+    name: str = "Bryan Mendoza"
 
     print(name)
 
