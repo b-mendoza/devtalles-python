@@ -27,3 +27,17 @@ text_entries: list[str] = ["a", "b", "c"]
 predefined_choices: tuple[
     Literal["day"], Literal["green"], Literal["happy"], Literal[5]
 ] = ("day", "green", "happy", 5)
+
+
+def main() -> None:
+    greeting = "Hello"
+
+    name = "Bryan"
+
+    last_name = "Mendoza"
+
+    print(f"{greeting}, {name} {last_name}!")
+
+
+if __name__ == "__main__":
+    main()
