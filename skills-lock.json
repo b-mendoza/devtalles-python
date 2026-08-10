@@ -89,7 +89,7 @@
       "source": "b-mendoza/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/refactoring-code/SKILL.md",
-      "computedHash": "ec6be32d3e068e8d2fabf8f58c3a3d95fa2c3575b6c758010d6fde06a3d64c3e"
+      "computedHash": "bf518bc38cd35992147dae1dcd57cfa3cdf70dcea13e4cb434ec4378812115dd"
     },
     "responding-to-pr-review-comments": {
       "source": "b-mendoza/agent-skills",
