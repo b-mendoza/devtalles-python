@@ -139,6 +139,12 @@
       "skillPath": "skills/validate-implementation-plan/SKILL.md",
       "computedHash": "b9c4118af23b87805dc5819cb59b7969c5ed9d0cb33eeec6e5184665d2cdf417"
     },
+    "vitest": {
+      "source": "antfu/skills",
+      "sourceType": "github",
+      "skillPath": "skills/vitest/SKILL.md",
+      "computedHash": "943d436114c677802426741980146c07560bf375297666b03062444f4b98a785"
+    },
     "writing-plans": {
       "source": "obra/superpowers",
       "sourceType": "github",
