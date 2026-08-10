@@ -55,6 +55,12 @@
       "skillPath": "skills/improving-test-suites/SKILL.md",
       "computedHash": "38ae1f88a4272570f34005e313be27aa6dcea9d903130a9e5c2687033aa9bc74"
     },
+    "interview-me": {
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/interview-me/SKILL.md",
+      "computedHash": "efded91ac7f7626239b338ce8622afeb557151b86532b632f3c9eb5b2ff9048f"
+    },
     "pr-creator": {
       "source": "b-mendoza/agent-skills",
       "sourceType": "github",
