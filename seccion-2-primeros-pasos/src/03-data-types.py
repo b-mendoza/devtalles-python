@@ -48,6 +48,20 @@ user_info: dict[Literal["name", "last_name", "age"], str | int] = {
 }
 
 
+# dataclasses are not a data type but are, I believe the same as `zod` schemas
+# but these classes are native to the language and DOES NOT perform type checking at runtime
+# they leaverage the native primitive types instead of methods like `zod` with
+# the difference that they are just a way to get stricter type definitions as the
+# object above if you try to access a property, the compiler is not able to
+# define a correct type definition based on the property you're trying to acces
+# but by using a `dataclass` the compiler is able to do it
+@dataclass(frozen=True)
+class UserProfile:
+    name: str
+    last_name: str
+    age: int
+
+
 def main() -> None:
     greeting = "Hello"
 
