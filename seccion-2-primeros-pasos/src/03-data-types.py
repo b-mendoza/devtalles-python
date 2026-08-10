@@ -65,7 +65,7 @@ class UserProfile:
 
 user_profile: UserProfile = UserProfile(
     age=26,
-    # last_name=5, <- Invalid. It will NOT throw at runtime
+    # last_name=5 is not valid. Python does not raise an error at runtime.
     last_name="Mendoza",
     name="Bryan",
 )
