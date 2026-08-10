@@ -1,3 +1,5 @@
+from typing import Literal
+
 # Data types
 # Strings (str) -> basically, text
 user_name: str = "Bryan"
@@ -20,3 +22,8 @@ is_studying: bool = True
 # Lists of elements (list[<primitive-data-type>])
 numeric_values: list[int] = [1, 2, 3]
 text_entries: list[str] = ["a", "b", "c"]
+
+# Tuples ->
+predefined_choices: tuple[
+    Literal["day"], Literal["green"], Literal["happy"], Literal[5]
+] = ("day", "green", "happy", 5)
