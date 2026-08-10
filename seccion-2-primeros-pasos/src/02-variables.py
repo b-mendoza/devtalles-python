@@ -10,6 +10,9 @@ def main() -> None:
 
     last_name = "Mendoza"
 
+    # Private variables
+    __greeting = "Hello! I'm learning Python"
+
     print(f"{greeting}, {name} {last_name}!")
 
 
