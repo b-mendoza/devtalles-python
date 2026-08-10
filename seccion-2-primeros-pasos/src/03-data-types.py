@@ -73,11 +73,7 @@ user_profile: UserProfile = UserProfile(
 def main() -> None:
     greeting = "Hello"
 
-    name = "Bryan"
-
-    last_name = "Mendoza"
-
-    print(f"{greeting}, {name} {last_name}!")
+    print(f"{greeting}, {user_profile.name} {user_profile.last_name}!")
 
 
 if __name__ == "__main__":
