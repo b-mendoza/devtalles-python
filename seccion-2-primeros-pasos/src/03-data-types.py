@@ -62,6 +62,14 @@ class UserProfile:
     age: int
 
 
+user_profile: UserProfile = UserProfile(
+    age=26,
+    # last_name=5, <- Invalid. It will NOT throw at runtime
+    last_name="Mendoza",
+    name="Bryan",
+)
+
+
 def main() -> None:
     greeting = "Hello"
 
