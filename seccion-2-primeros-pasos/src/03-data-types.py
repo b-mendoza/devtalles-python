@@ -37,9 +37,9 @@ unique_integers_collection: set[int] = {
     3,
 }
 
-# dictionaries -> key value pairs like an object
-# I'm not sure if Python has their own `as const` or `satisfies` counterparts to
-# leaverage the compiler's capability of implicity inferring the type of a value
+# dict holds key-value pairs.
+# Literal restricts the keys to specific values.
+# Python has no direct equivalent to TypeScript `as const` or `satisfies`.
 user_info: dict[Literal["name", "last_name", "age"], str | int] = {
     "name": "Bryan",
     "last_name": "Mendoza",
