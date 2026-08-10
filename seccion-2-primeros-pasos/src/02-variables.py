@@ -15,6 +15,8 @@ def main() -> None:
 
     print(f"{greeting}, {name} {last_name}!")
 
+    print(f"The following is the value of a private variable -> {__greeting}")
+
 
 if __name__ == "__main__":
     main()
