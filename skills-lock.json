@@ -1,6 +1,12 @@
 {
   "version": 1,
   "skills": {
+    "api-security-best-practices": {
+      "source": "sickn33/antigravity-awesome-skills",
+      "sourceType": "github",
+      "skillPath": "skills/api-security-best-practices/SKILL.md",
+      "computedHash": "12f1913c0571728b672b912bca6895b5847664651e7b40fc7c6b483c8238b8ac"
+    },
     "code-review-excellence": {
       "source": "wshobson/agents",
       "sourceType": "github",
