@@ -53,7 +53,7 @@
       "source": "b-mendoza/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/improving-test-suites/SKILL.md",
-      "computedHash": "38ae1f88a4272570f34005e313be27aa6dcea9d903130a9e5c2687033aa9bc74"
+      "computedHash": "75a9448569bb74f95aea4c778edac7e144ac159a41939b8c9d8374df8a785cb9"
     },
     "interview-me": {
       "source": "addyosmani/agent-skills",
