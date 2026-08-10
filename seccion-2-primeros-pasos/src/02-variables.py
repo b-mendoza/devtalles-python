@@ -1,4 +1,4 @@
-# Constants
+# PI is a constant value.
 PI = 3.1416
 
 
