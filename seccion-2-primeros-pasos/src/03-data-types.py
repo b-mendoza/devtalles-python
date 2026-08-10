@@ -23,7 +23,7 @@ is_studying: bool = True
 numeric_values: list[int] = [1, 2, 3]
 text_entries: list[str] = ["a", "b", "c"]
 
-# Tuples ->
+# tuple holds ordered values that you cannot change.
 predefined_choices: tuple[
     Literal["day"], Literal["green"], Literal["happy"], Literal[5]
 ] = ("day", "green", "happy", 5)
